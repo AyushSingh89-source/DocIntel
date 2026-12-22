@@ -1,0 +1,257 @@
+.an-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 14px;
+}
+.an article {
+  scroll-margin-top: 18px;
+}
+.an .an-pair blockquote {
+  padding: 14px;
+  border-radius: 8px;
+  background: var(--bg);
+  border-left: 3px solid var(--accent);
+}
+.an {
+  --bg: #f6f7fc;
+  --card: white;
+  --ink: #171932;
+  --muted: #616981;
+  --line: #dee2f1;
+  --accent: #5141c7;
+  --tint: #efedff;
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100dvh;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.an-dark {
+  color-scheme: dark;
+  --bg: #101320;
+  --card: #191e33;
+  --ink: #eff2ff;
+  --muted: #adb6d6;
+  --line: #333b5b;
+  --accent: #c2bfff;
+  --tint: #312e59;
+}
+.an header,
+.an a,
+.an h2,
+.an button,
+.an-buttons,
+.an-check,
+.an-selection {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.an header {
+  background: var(--card);
+  padding: 14px 4%;
+  border-bottom: 1px solid var(--line);
+}
+.an header a {
+  font-size: 18px;
+  margin-right: 1rem;
+}
+.an a {
+  color: var(--accent);
+}
+.an header span,
+.an p,
+.an small {
+  color: var(--muted);
+}
+.an svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+.an-layout {
+  display: grid;
+  grid-template-columns: minmax(255px, 28%) minmax(0, 1fr);
+  gap: 28px;
+  max-width: 1240px;
+  padding: 28px;
+  margin: auto;
+  align-items: start;
+}
+.an aside,
+.an-card,
+.an dialog {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px;
+  min-width: 0;
+  color: var(--ink);
+}
+.an aside {
+  max-height: calc(100dvh - 115px);
+  overflow: auto;
+  position: sticky;
+  top: 20px;
+}
+.an-list {
+  margin: 12px 0;
+  max-height: 320px;
+  overflow: auto;
+}
+.an h1 {
+  font-size: 28px;
+  font-weight: 680;
+  letter-spacing: -0.035em;
+}
+.an h2 {
+  font-size: 16px;
+  font-weight: 650;
+  margin-bottom: 14px;
+}
+.an fieldset h2 {
+  margin-top: 24px;
+}
+.an fieldset {
+  min-width: 0;
+}
+.an input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin: 0;
+  accent-color: #5547dc;
+}
+.an-check {
+  padding: 10px 0;
+  cursor: pointer;
+}
+.an summary {
+  margin-left: 24px;
+  color: var(--accent);
+  cursor: pointer;
+}
+.an details label {
+  margin-left: 24px;
+}
+.an button,
+.an select {
+  border: 1px solid var(--line);
+  padding: 9px 12px;
+  border-radius: 9px;
+  max-width: 100%;
+  background: var(--card);
+}
+.an button:hover,
+.an button[aria-pressed="true"],
+.an button[aria-current="true"] {
+  background: var(--tint);
+  color: var(--accent);
+}
+.an .an-saved {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 8px;
+}
+.an small {
+  display: block;
+  font-size: 12px;
+}
+.an-card {
+  margin-top: 18px;
+}
+.an-buttons {
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.an p {
+  margin: 14px 0;
+  line-height: 1.6;
+}
+.an .an-run {
+  background: #5547dc;
+  color: white;
+  font-weight: 600;
+  padding: 11px 20px;
+  margin-top: 18px;
+}
+.an-selection,
+.an-finding {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+.an-selection b {
+  color: var(--accent);
+}
+.an-finding {
+  font-size: 15px;
+  line-height: 1.65;
+}
+.an-finding small {
+  font-weight: 600;
+  color: var(--accent);
+}
+.an .an-ref {
+  font-size: 12px;
+  color: var(--accent);
+  background: var(--tint);
+  margin-top: 7px;
+  border: 0;
+  text-align: left;
+}
+.an blockquote {
+  margin-top: 12px;
+  padding-left: 14px;
+  border-left: 3px solid var(--line);
+}
+.an dialog {
+  margin: auto;
+  max-width: min(94vw, 740px);
+  max-height: 80dvh;
+}
+.an dialog h2 {
+  position: sticky;
+  top: -22px;
+  background: var(--card);
+  padding: 12px 0;
+}
+.an dialog::backdrop {
+  background: #10152b88;
+}
+.an mark {
+  background: #ffe489;
+  color: #332900;
+}
+.an [role="alert"] {
+  color: #da5454;
+}
+@media (max-width: 780px) {
+  .an-layout {
+    grid-template-columns: 1fr;
+    padding: 14px;
+    gap: 16px;
+  }
+  .an aside {
+    max-height: 345px;
+    position: static;
+  }
+  .an header span {
+    display: none;
+  }
+  .an header button {
+    margin-left: auto;
+  }
+  .an-card {
+    padding: 14px;
+  }
+  .an button {
+    padding: 8px;
+  }
+  .an-selection {
+    flex-wrap: wrap;
+  }
+  .an h1 {
+    font-size: 23px;
+  }
+}

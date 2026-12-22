@@ -1,0 +1,236 @@
+*:focus-visible {
+  outline: 3px solid #867aff;
+  outline-offset: 3px;
+}
+.desk {
+  --ink: #191c36;
+  --soft: #60677f;
+  --line: #dfe3ee;
+  --panel: white;
+  --wash: #f6f7fc;
+  --accent: #5145cd;
+  --tint: #efedff;
+  min-height: 100dvh;
+  background: var(--wash);
+  color: var(--ink);
+  font-size: 14px;
+}
+.desk.night {
+  --ink: #f2f2ff;
+  --soft: #b4bbd3;
+  --line: #333955;
+  --panel: #1b2035;
+  --wash: #111526;
+  --accent: #b7b1ff;
+  --tint: #2d2b54;
+  color-scheme: dark;
+}
+.desk header {
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+.desk header > div,
+.desk-body {
+  width: min(1080px, 92%);
+  margin: auto;
+}
+.desk header > div,
+.desk header :is(strong, span, button),
+.desk-title,
+.desk nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.desk header > div {
+  height: 70px;
+}
+.desk header strong {
+  font-size: 21px;
+  letter-spacing: -0.7px;
+  margin-right: auto;
+}
+.desk header strong svg,
+.desk nav svg {
+  color: var(--accent);
+}
+.desk header span {
+  font-size: 13px;
+  color: var(--soft);
+  margin-right: 14px;
+}
+.desk header span svg {
+  color: #169678;
+}
+.desk header button {
+  padding: 9px;
+  border-radius: 9px;
+}
+.desk header button:hover,
+.desk .library button:hover {
+  background: var(--tint);
+}
+.desk-title {
+  padding: 32px 0 20px;
+}
+.desk-title h1 {
+  font-size: 30px;
+  font-weight: 650;
+  letter-spacing: -1px;
+  overflow-wrap: anywhere;
+}
+.desk-title small {
+  background: var(--tint);
+  color: var(--accent);
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+.desk nav {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.desk nav a,
+.desk .library {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 3px 10px #17224805;
+}
+.desk nav a {
+  padding: 20px 16px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 15px;
+}
+.desk nav a:hover,
+.desk .library > label:hover {
+  border-color: var(--accent);
+}
+.desk nav small {
+  display: block;
+  color: var(--soft);
+  font-weight: 400;
+  margin-top: 3px;
+}
+.desk nav svg:first-child {
+  width: 42px;
+  height: 42px;
+  background: var(--tint);
+  padding: 10px;
+  border-radius: 12px;
+  flex: none;
+}
+.desk nav svg:last-child {
+  margin-left: auto;
+  width: 17px;
+}
+.desk .library {
+  padding: clamp(14px, 3vw, 28px);
+}
+.desk-body {
+  padding-bottom: 32px;
+}
+.desk .library > label {
+  background: var(--wash);
+  border-color: #9390d8;
+  gap: 3px;
+  text-align: center;
+  font-weight: 600;
+}
+.desk .library :is(small, .empty) {
+  color: var(--soft);
+  font-weight: 400;
+}
+.desk .empty {
+  text-align: center;
+  padding: 25px 0;
+}
+.desk .library :is(input, select, button) {
+  border-color: var(--line);
+  accent-color: var(--accent);
+}
+.desk .library select {
+  color-scheme: inherit;
+}
+.desk .library > div.flex > div.flex {
+  min-width: 0;
+}
+.desk .library select {
+  min-width: 0;
+}
+.desk .doc-row {
+  margin-bottom: 8px;
+}
+.doc-row button {
+  min-width: 0;
+  padding: 12px;
+}
+.doc-row b {
+  color: var(--accent);
+  font-weight: 600;
+}
+.doc-row b[data-state="completed"] {
+  color: #098567;
+}
+.night .doc-row b[data-state="completed"] {
+  color: #67e3c1;
+}
+.doc-row b[data-state="failed"],
+.desk [role="alert"] {
+  color: #df5151;
+}
+@media (max-width: 900px) {
+  .desk nav {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .desk nav a {
+    padding: 10px 14px;
+  }
+  .desk-title {
+    padding: 20px 0 12px;
+  }
+  .desk-title h1 {
+    font-size: 25px;
+  }
+}
+@media (max-width: 580px) {
+  .desk header span {
+    display: none;
+  }
+  .desk nav small {
+    display: none;
+  }
+  .desk nav svg:first-child {
+    width: 34px;
+    height: 34px;
+    padding: 7px;
+  }
+  .doc-row button {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 3px 8px;
+  }
+  .doc-row small {
+    grid-column: 2;
+  }
+  .desk .library > label {
+    padding: 20px 8px;
+  }
+  .desk .library > div.flex:not(.doc-row) {
+    flex-wrap: wrap;
+  }
+  .doc-row input {
+    flex: none;
+  }
+  .doc-row button {
+    flex: 1;
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .desk header > div {
+    gap: 4px;
+  }
+}

@@ -1,0 +1,82 @@
+@import "tailwindcss";
+body {
+  font-family: Inter, system-ui, sans-serif;
+}
+input {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px;
+  border: 1px solid #9394ac77;
+  border-radius: 10px;
+  background: transparent;
+}
+a {
+  color: #645afa;
+  font-weight: 600;
+}
+a:hover {
+  text-decoration: underline;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+}
+.art {
+  background:
+    radial-gradient(ellipse at 85% 65%, #6057eb, transparent 62%),
+    linear-gradient(145deg, #111538, #312980);
+}
+.sheet {
+  position: absolute;
+  left: 30%;
+  top: 17%;
+  width: 43%;
+  height: 64%;
+  background: linear-gradient(155deg, #ffffff55, #ffffff09);
+  border: 1px solid #ffffff77;
+  border-radius: 8%;
+  transform: rotate(-13deg);
+  box-shadow: 0 25px 60px #11004633;
+}
+.sheet:nth-child(2) {
+  transform: rotate(3deg) translateX(12%);
+}
+.sheet:last-child {
+  transform: rotate(17deg) translateX(24%);
+  background: linear-gradient(140deg, white, #b2afff);
+  padding: 9% 6%;
+}
+.sheet i {
+  display: block;
+  background: #7266d455;
+  height: 4%;
+  border-radius: 2rem;
+  margin-bottom: 10%;
+}
+.sheet i:first-child {
+  background: #5c50df;
+  width: 45%;
+  height: 9%;
+  margin-bottom: 20%;
+}
+.library button,
+.library select {
+  border: 1px solid #8891aa55;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.65rem;
+  max-width: 100%;
+  color-scheme: light dark;
+}
+.library button:hover {
+  background: #818cf825;
+}
+.library input[hidden] {
+  display: none;
+}
+.library option {
+  color: #111827;
+  background: white;
+}

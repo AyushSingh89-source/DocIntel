@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","module":"NodeNext","strict":true,"rootDir":"apps/api/src","outDir":"dist","skipLibCheck":true,"types":["node"]},"include":["apps/api/src"]}

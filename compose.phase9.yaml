@@ -1,0 +1,30 @@
+# Use only with -p docintel-phase9 -f compose.yaml -f compose.phase9.yaml
+services:
+  api:
+    image: docintel-phase9-api
+    ports: !override ["127.0.0.1:4109:4000"]
+    environment:
+      ORIGIN: http://localhost:4109
+      SMTP_URL: smtp://mailpit:1025
+      PURGE_INTERVAL_MS: "3000"
+      CACHE_TTL_SECONDS: "300"
+  worker:
+    image: docintel-phase9-api
+  mailpit:
+    ports: !override ["127.0.0.1:8109:8025"]
+  minio:
+    image: docintel-minio
+    pull_policy: never
+  ai:
+    image: docintel-ai
+    pull_policy: never
+  models:
+    image: docintel-phase9-models
+  k6:
+    profiles: [load]
+    image: grafana/k6:1.4.2
+    environment:
+      K6_NO_USAGE_REPORT: "true"
+    volumes:
+      - ./tests/performance:/scripts:ro
+    command: run --quiet /scripts/load.js

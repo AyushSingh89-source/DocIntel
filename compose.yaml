@@ -1,0 +1,142 @@
+name: docintel
+x-runtime: &runtime
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: ["ALL"]
+  read_only: true
+  tmpfs: ["/tmp:rw,noexec,nosuid,size=64m"]
+  restart: unless-stopped
+services:
+  cache:
+    image: redis:7-alpine
+    command: ["redis-server","--maxmemory","48mb","--maxmemory-policy","allkeys-lru","--save","","--appendonly","no"]
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  models:
+    <<: *runtime
+    networks: [inference]
+    build: ./services/models
+    mem_limit: 1650m
+    environment:
+      CHUNK_SIZE: ${CHUNK_SIZE:-220}
+      CHUNK_OVERLAP: ${CHUNK_OVERLAP:-40}
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+  ai:
+    <<: *runtime
+    networks: [inference]
+    build: ./services/ai
+    mem_limit: 768m
+    environment:
+      OMP_THREAD_LIMIT: 2
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+  worker:
+    <<: *runtime
+    networks: [default,inference]
+    image: docintel-api
+    pull_policy: never
+    command: node dist/worker.js
+    environment:
+      PGHOST: postgres
+      PGUSER: docintel
+      PGDATABASE: docintel
+      PGPASSWORD: ${POSTGRES_PASSWORD:-local_dev_only}
+      STORAGE_SECRET: ${STORAGE_SECRET:-local_storage_only}
+    depends_on:
+      models:
+        condition: service_healthy
+      ai:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      api:
+        condition: service_healthy
+  minio:
+    build: ./infrastructure/minio
+    command: server /data
+    environment:
+      MINIO_ROOT_USER: docintel
+      MINIO_ROOT_PASSWORD: ${STORAGE_SECRET:-local_storage_only}
+    volumes:
+      - objects:/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:9000/minio/health/ready"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: docintel
+      POSTGRES_DB: docintel
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local_dev_only}
+    volumes:
+      - data:/var/lib/postgresql/data
+      - ./packages/database/migrations/001_initial.sql:/docker-entrypoint-initdb.d/001_initial.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h localhost -U docintel"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  mailpit:
+    image: axllent/mailpit:v1.27
+    ports:
+      - "127.0.0.1:8025:8025"
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server","--appendonly","yes","--appendfsync","everysec","--maxmemory-policy","noeviction"]
+    volumes:
+      - queue:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  api:
+    <<: *runtime
+    networks: [default,inference]
+    image: docintel-api
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    environment:
+      PGHOST: postgres
+      STORAGE_SECRET: ${STORAGE_SECRET:-local_storage_only}
+      CACHE_URL: redis://cache:6379
+      CACHE_TTL_SECONDS: ${CACHE_TTL_SECONDS:-300}
+      PGUSER: docintel
+      PGDATABASE: docintel
+      PGPASSWORD: ${POSTGRES_PASSWORD:-local_dev_only}
+      JWT_SECRET: ${JWT_SECRET:-}
+      SMTP_URL: ${SMTP_URL:-smtp://mailpit:1025}
+      ORIGIN: ${ORIGIN:-http://localhost:4000}
+    ports:
+      - "127.0.0.1:4000:4000"
+    depends_on:
+      minio:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:4000/health/ready').then(r=>process.exit(r.ok?0:1))"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+networks:
+  inference:
+    internal: true
+volumes:
+  queue:
+  objects:
+  data:

@@ -1,0 +1,11 @@
+Invoice ID: INV-2026-0042
+Organization: Cedar Ridge Services
+Name: Sam Brooks
+Date: 2026-04-01
+Due date: 2026-04-16
+
+Item | Quantity | Amount
+Annual subscription | 1 | $15,000.00
+
+Total: $15,000.00
+Please send the receipt to the accounts team.

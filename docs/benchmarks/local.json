@@ -1,0 +1,2534 @@
+{
+  "date": "2026-12-22T14:32:11.471Z",
+  "runtime": "v22.19.0",
+  "cases": [
+    [
+      "Notice period is 60 days.",
+      "What is the notice period?",
+      "60 days"
+    ],
+    [
+      "An annual travel allowance of USD 950 is available to each employee.",
+      "How much can staff spend on trips each year?",
+      "950"
+    ],
+    [
+      "The contract renewal date is April 17, 2028.",
+      "When is the agreement renewed?",
+      "April 17"
+    ],
+    [
+      "The library closes at 7 PM on Saturdays.",
+      "What time does the library close on Saturday?",
+      "7 PM"
+    ],
+    [
+      "Invoices are payable within 30 days of receipt.",
+      "How long do customers have to pay invoices?",
+      "30 days"
+    ],
+    [
+      "The operations team is headquartered in Pune.",
+      "Where is the operations team based?",
+      "Pune"
+    ]
+  ],
+  "ingestionMs": 3425.3374999999996,
+  "rounds": [
+    {
+      "concurrency": 1,
+      "bypass": true,
+      "requests": 120,
+      "requestsPerSecond": 38.27473811148359,
+      "httpMs": {
+        "p50": 18.89849999999933,
+        "p95": 51.069800000000214,
+        "p99": 154.9270000000006
+      },
+      "retrievalMs": {
+        "p50": 10.81,
+        "p95": 37.36,
+        "p99": 147.6
+      },
+      "samples": [
+        {
+          "ms": 35.67990000000009,
+          "retrieval": 18.21,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 33.13540000000012,
+          "retrieval": 21.58,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 49.844200000000455,
+          "retrieval": 26.12,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 39.373099999999795,
+          "retrieval": 17.79,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 48.095400000000154,
+          "retrieval": 37.36,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.532900000000154,
+          "retrieval": 17.52,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.46810000000005,
+          "retrieval": 14.11,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 25.382299999999304,
+          "retrieval": 14.04,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.248099999999795,
+          "retrieval": 12.99,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 32.90229999999974,
+          "retrieval": 11.59,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.76000000000022,
+          "retrieval": 11.1,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.278800000000047,
+          "retrieval": 17.63,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.737199999999575,
+          "retrieval": 10.92,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.93039999999928,
+          "retrieval": 13.41,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.65939999999955,
+          "retrieval": 9.21,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.42029999999977,
+          "retrieval": 10.54,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.017799999999625,
+          "retrieval": 10.69,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 32.49070000000029,
+          "retrieval": 11.84,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.624700000000303,
+          "retrieval": 12.12,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.6875,
+          "retrieval": 10.4,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 175.9299000000001,
+          "retrieval": 169.96,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 28.30109999999968,
+          "retrieval": 21.4,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 132.98499999999967,
+          "retrieval": 125.84,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 154.9270000000006,
+          "retrieval": 147.6,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.072799999999916,
+          "retrieval": 13.27,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 34.3100000000004,
+          "retrieval": 26.15,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 28.302599999999984,
+          "retrieval": 18.83,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 58.66639999999916,
+          "retrieval": 40.1,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 27.03690000000006,
+          "retrieval": 20.26,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 120.3771999999999,
+          "retrieval": 110.95,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 40.16449999999986,
+          "retrieval": 15.75,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 40.039999999999964,
+          "retrieval": 17.81,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 36.44840000000022,
+          "retrieval": 18.13,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.838400000000547,
+          "retrieval": 12.95,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 30.27180000000044,
+          "retrieval": 21.06,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.190999999999804,
+          "retrieval": 10.15,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 25.00799999999981,
+          "retrieval": 15.19,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.516500000000633,
+          "retrieval": 13.71,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 24.82629999999972,
+          "retrieval": 17.05,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.175099999999475,
+          "retrieval": 11.69,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.45640000000003,
+          "retrieval": 8.97,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.392799999999625,
+          "retrieval": 9.07,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.57219999999961,
+          "retrieval": 8.31,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.681499999999687,
+          "retrieval": 9.15,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.922599999999875,
+          "retrieval": 9.37,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.439800000000105,
+          "retrieval": 8.09,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.49279999999999,
+          "retrieval": 10.38,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.46140000000014,
+          "retrieval": 9.85,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.983799999999974,
+          "retrieval": 9.08,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.311299999999392,
+          "retrieval": 8.36,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.307800000000498,
+          "retrieval": 13.22,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.4350000000004,
+          "retrieval": 19.46,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.304599999999482,
+          "retrieval": 10.22,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.66699999999946,
+          "retrieval": 12.7,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.751200000000608,
+          "retrieval": 9.54,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.992599999999584,
+          "retrieval": 10.07,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.692399999999907,
+          "retrieval": 9.91,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.51300000000083,
+          "retrieval": 8.87,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.846000000000458,
+          "retrieval": 9.77,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.348700000000463,
+          "retrieval": 10.81,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.94890000000032,
+          "retrieval": 13.25,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.532499999999345,
+          "retrieval": 13.15,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.469000000000051,
+          "retrieval": 8.6,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.3095000000003,
+          "retrieval": 11.15,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 27.66230000000087,
+          "retrieval": 9.37,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.369300000000294,
+          "retrieval": 17.33,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.368399999999383,
+          "retrieval": 9.2,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.839199999999437,
+          "retrieval": 20.25,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.520700000000033,
+          "retrieval": 9.42,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 32.11529999999948,
+          "retrieval": 10.41,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 34.429699999999684,
+          "retrieval": 18.28,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.10069999999996,
+          "retrieval": 9.63,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.820099999999911,
+          "retrieval": 8.92,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.636800000000221,
+          "retrieval": 8.87,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.702000000000226,
+          "retrieval": 9.09,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.488400000000183,
+          "retrieval": 8.42,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.872699999999895,
+          "retrieval": 9.1,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 13.544800000000578,
+          "retrieval": 7.98,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.108000000000175,
+          "retrieval": 8.77,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.63170000000082,
+          "retrieval": 9.45,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.724299999999857,
+          "retrieval": 8.36,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.38130000000001,
+          "retrieval": 8.52,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.02520000000004,
+          "retrieval": 8.31,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 13.886499999999614,
+          "retrieval": 8.46,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.395800000000236,
+          "retrieval": 9.28,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.824399999999514,
+          "retrieval": 8.43,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 12.846199999999953,
+          "retrieval": 7.74,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.484300000000076,
+          "retrieval": 8.49,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 13.926800000000185,
+          "retrieval": 8.02,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.855500000000575,
+          "retrieval": 9.19,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.701000000000022,
+          "retrieval": 12.62,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.01220000000012,
+          "retrieval": 11.03,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.503600000000006,
+          "retrieval": 9.59,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.85529999999926,
+          "retrieval": 10.15,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 24.36120000000028,
+          "retrieval": 17.38,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 55.67370000000028,
+          "retrieval": 49.61,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.092999999999847,
+          "retrieval": 10.61,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.661299999999756,
+          "retrieval": 10.04,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 13.581299999999828,
+          "retrieval": 8.21,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 15.975400000000263,
+          "retrieval": 10.44,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.77019999999993,
+          "retrieval": 9.94,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 31.68119999999999,
+          "retrieval": 24.9,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 51.069800000000214,
+          "retrieval": 8.73,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.125299999999697,
+          "retrieval": 13.08,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.166400000000067,
+          "retrieval": 12.47,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.89849999999933,
+          "retrieval": 11.28,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.60269999999946,
+          "retrieval": 14.1,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.72479999999996,
+          "retrieval": 11.99,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.914599999999155,
+          "retrieval": 12.51,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.276300000000447,
+          "retrieval": 11.68,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.683999999999287,
+          "retrieval": 12.14,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.889600000000428,
+          "retrieval": 17.38,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.265599999999722,
+          "retrieval": 10.77,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 24.440700000000106,
+          "retrieval": 18.15,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.442799999999806,
+          "retrieval": 12.95,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.22479999999996,
+          "retrieval": 10.59,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.534899999999652,
+          "retrieval": 10.45,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 14.186200000000099,
+          "retrieval": 8.31,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.115899999999783,
+          "retrieval": 10.24,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.1308999999992,
+          "retrieval": 10.17,
+          "cache": "BYPASS"
+        }
+      ]
+    },
+    {
+      "concurrency": 1,
+      "bypass": false,
+      "requests": 120,
+      "requestsPerSecond": 114.1340464428554,
+      "httpMs": {
+        "p50": 7.971199999999953,
+        "p95": 13.207699999999932,
+        "p99": 22.359300000000076
+      },
+      "retrievalMs": {
+        "p50": 2.58,
+        "p95": 4.14,
+        "p99": 6.81
+      },
+      "samples": [
+        {
+          "ms": 14.854599999999664,
+          "retrieval": 7.41,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.223899999999958,
+          "retrieval": 2.99,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.328199999999924,
+          "retrieval": 2.63,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.763299999999617,
+          "retrieval": 4.65,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.90689999999995,
+          "retrieval": 6.81,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.561399999999594,
+          "retrieval": 4.14,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.081899999999223,
+          "retrieval": 4.1,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.730900000000474,
+          "retrieval": 6.11,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.258899999999812,
+          "retrieval": 4.49,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.077400000000125,
+          "retrieval": 3.57,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.955899999999929,
+          "retrieval": 2.52,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.836099999999533,
+          "retrieval": 2.53,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.8774999999996,
+          "retrieval": 2.38,
+          "cache": "HIT"
+        },
+        {
+          "ms": 6.952299999999923,
+          "retrieval": 2.19,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.1656999999995605,
+          "retrieval": 2.3,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.349799999999959,
+          "retrieval": 2.58,
+          "cache": "HIT"
+        },
+        {
+          "ms": 6.714899999999943,
+          "retrieval": 2.17,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.896899999999732,
+          "retrieval": 2.22,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.604000000000269,
+          "retrieval": 2.61,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.845699999999852,
+          "retrieval": 3.06,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.456200000000536,
+          "retrieval": 3.09,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.006999999999607,
+          "retrieval": 2.9,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.641100000000733,
+          "retrieval": 2.77,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.149699999999939,
+          "retrieval": 2.38,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.982699999999568,
+          "retrieval": 2.87,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.516200000000026,
+          "retrieval": 2.25,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.582800000000134,
+          "retrieval": 3.56,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.739700000000084,
+          "retrieval": 2.58,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.171400000000176,
+          "retrieval": 2.52,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.009699999999611,
+          "retrieval": 2.98,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.03519999999935,
+          "retrieval": 3.27,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.759900000000016,
+          "retrieval": 2.5,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.960000000000036,
+          "retrieval": 2.52,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.207699999999932,
+          "retrieval": 2.99,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.273300000000745,
+          "retrieval": 2.42,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.985000000000582,
+          "retrieval": 3.46,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.26339999999982,
+          "retrieval": 2.29,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.308899999999994,
+          "retrieval": 3.85,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.755100000000311,
+          "retrieval": 2.78,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.164899999999761,
+          "retrieval": 2.44,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.717900000000554,
+          "retrieval": 2.36,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.00380000000041,
+          "retrieval": 2.52,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.05999999999949,
+          "retrieval": 2.87,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.971199999999953,
+          "retrieval": 2.6,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.296500000000378,
+          "retrieval": 2.31,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.39140000000043,
+          "retrieval": 3.21,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.077699999999822,
+          "retrieval": 2.59,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.9179000000003725,
+          "retrieval": 2.61,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.359300000000076,
+          "retrieval": 3.26,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.944800000001123,
+          "retrieval": 3.33,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.881100000000515,
+          "retrieval": 2.94,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.11160000000018,
+          "retrieval": 2.66,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.332900000001246,
+          "retrieval": 2.43,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.21140000000014,
+          "retrieval": 2.8,
+          "cache": "HIT"
+        },
+        {
+          "ms": 6.731999999999971,
+          "retrieval": 2.3,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.806500000000597,
+          "retrieval": 3.22,
+          "cache": "HIT"
+        },
+        {
+          "ms": 6.947099999999409,
+          "retrieval": 2.45,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.83009999999922,
+          "retrieval": 2.56,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.8562999999994645,
+          "retrieval": 2.82,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.534599999999045,
+          "retrieval": 3.13,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.005999999999403,
+          "retrieval": 2.31,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.4782000000013795,
+          "retrieval": 2.55,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.317199999999502,
+          "retrieval": 3.08,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.833499999998821,
+          "retrieval": 2.48,
+          "cache": "HIT"
+        },
+        {
+          "ms": 6.971700000000055,
+          "retrieval": 2.52,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.32049999999981,
+          "retrieval": 3.68,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.91070000000036,
+          "retrieval": 3.58,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.531100000000151,
+          "retrieval": 2.44,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.213300000001254,
+          "retrieval": 2.84,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.72899999999936,
+          "retrieval": 2.56,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.130700000001525,
+          "retrieval": 2.72,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.709999999999127,
+          "retrieval": 2.57,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.484300000000076,
+          "retrieval": 2.49,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.720999999999549,
+          "retrieval": 2.47,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.9099999999998545,
+          "retrieval": 2.42,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.96559999999954,
+          "retrieval": 2.48,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.888899999999921,
+          "retrieval": 2.42,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.468600000000151,
+          "retrieval": 2.36,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.503899999999703,
+          "retrieval": 2.6,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.382299999999304,
+          "retrieval": 2.38,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.143299999999726,
+          "retrieval": 2.5,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.485800000000381,
+          "retrieval": 2.43,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.672599999999875,
+          "retrieval": 2.36,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.259299999999712,
+          "retrieval": 2.53,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.827199999999721,
+          "retrieval": 2.4,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.300699999999779,
+          "retrieval": 2.8,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.085399999999936,
+          "retrieval": 2.58,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.343300000000454,
+          "retrieval": 2.79,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.231499999999869,
+          "retrieval": 3.2,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.519099999999526,
+          "retrieval": 2.69,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.077000000001135,
+          "retrieval": 2.76,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.712199999999939,
+          "retrieval": 2.37,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.915199999999459,
+          "retrieval": 4.06,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.444100000000617,
+          "retrieval": 2.51,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.0803000000014435,
+          "retrieval": 2.47,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.750700000000506,
+          "retrieval": 2.52,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.6299999999992,
+          "retrieval": 2.68,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.791900000000169,
+          "retrieval": 2.39,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.1458999999995285,
+          "retrieval": 2.46,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.801099999998769,
+          "retrieval": 2.4,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.852000000000771,
+          "retrieval": 2.4,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.289300000000367,
+          "retrieval": 2.31,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.693300000000818,
+          "retrieval": 2.58,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.365200000000186,
+          "retrieval": 2.5,
+          "cache": "HIT"
+        },
+        {
+          "ms": 15.091200000000754,
+          "retrieval": 4.57,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.190400000001318,
+          "retrieval": 3.56,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.031100000000151,
+          "retrieval": 2.66,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.789600000000064,
+          "retrieval": 2.44,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.34269999999924,
+          "retrieval": 3.33,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.6578000000008615,
+          "retrieval": 2.71,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.136800000000221,
+          "retrieval": 3.98,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.497000000001208,
+          "retrieval": 2.95,
+          "cache": "HIT"
+        },
+        {
+          "ms": 6.860999999998967,
+          "retrieval": 2.42,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.3518999999996595,
+          "retrieval": 2.51,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.244799999998577,
+          "retrieval": 2.45,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.242199999998775,
+          "retrieval": 2.31,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.097999999999956,
+          "retrieval": 3,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.9439000000002125,
+          "retrieval": 2.55,
+          "cache": "HIT"
+        },
+        {
+          "ms": 7.269000000000233,
+          "retrieval": 2.49,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.073099999999613,
+          "retrieval": 2.96,
+          "cache": "HIT"
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "bypass": false,
+      "requests": 120,
+      "requestsPerSecond": 229.98573130192014,
+      "httpMs": {
+        "p50": 14.034499999999753,
+        "p95": 33.24510000000009,
+        "p99": 36.175100000000384
+      },
+      "retrievalMs": {
+        "p50": 3.83,
+        "p95": 11.66,
+        "p99": 25.67
+      },
+      "samples": [
+        {
+          "ms": 11.896300000000338,
+          "retrieval": 4.21,
+          "cache": "HIT"
+        },
+        {
+          "ms": 32.338300000001254,
+          "retrieval": 2.81,
+          "cache": "HIT"
+        },
+        {
+          "ms": 33.24510000000009,
+          "retrieval": 2.54,
+          "cache": "HIT"
+        },
+        {
+          "ms": 34.21389999999883,
+          "retrieval": 7.91,
+          "cache": "HIT"
+        },
+        {
+          "ms": 23.558999999999287,
+          "retrieval": 2.72,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.952900000000227,
+          "retrieval": 4.74,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.59940000000097,
+          "retrieval": 5.48,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.51130000000012,
+          "retrieval": 6.07,
+          "cache": "HIT"
+        },
+        {
+          "ms": 23.07840000000033,
+          "retrieval": 4.21,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.255799999998999,
+          "retrieval": 3.44,
+          "cache": "HIT"
+        },
+        {
+          "ms": 17.70260000000053,
+          "retrieval": 4.35,
+          "cache": "HIT"
+        },
+        {
+          "ms": 16.092399999999543,
+          "retrieval": 4.89,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.509100000001126,
+          "retrieval": 4.71,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.75590000000011,
+          "retrieval": 4.59,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.436499999999796,
+          "retrieval": 3.46,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.951000000000931,
+          "retrieval": 3.45,
+          "cache": "HIT"
+        },
+        {
+          "ms": 34.74719999999979,
+          "retrieval": 7.41,
+          "cache": "HIT"
+        },
+        {
+          "ms": 19.839700000000448,
+          "retrieval": 10.47,
+          "cache": "HIT"
+        },
+        {
+          "ms": 34.519900000001144,
+          "retrieval": 11.66,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.802600000000893,
+          "retrieval": 7.73,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.662899999999354,
+          "retrieval": 5.18,
+          "cache": "HIT"
+        },
+        {
+          "ms": 36.175100000000384,
+          "retrieval": 25.67,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.453400000000329,
+          "retrieval": 5.47,
+          "cache": "HIT"
+        },
+        {
+          "ms": 18.443199999999706,
+          "retrieval": 7.2,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.604799999999159,
+          "retrieval": 3.92,
+          "cache": "HIT"
+        },
+        {
+          "ms": 29.09230000000025,
+          "retrieval": 17.86,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.689900000001217,
+          "retrieval": 4.58,
+          "cache": "HIT"
+        },
+        {
+          "ms": 15.80829999999878,
+          "retrieval": 6.04,
+          "cache": "HIT"
+        },
+        {
+          "ms": 25.8104000000003,
+          "retrieval": 5.19,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.09140000000116,
+          "retrieval": 6.28,
+          "cache": "HIT"
+        },
+        {
+          "ms": 19.551100000000588,
+          "retrieval": 5.32,
+          "cache": "HIT"
+        },
+        {
+          "ms": 23.118999999998778,
+          "retrieval": 11.56,
+          "cache": "HIT"
+        },
+        {
+          "ms": 27.46349999999984,
+          "retrieval": 15.04,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.340099999999438,
+          "retrieval": 3.36,
+          "cache": "HIT"
+        },
+        {
+          "ms": 17.488000000001193,
+          "retrieval": 3.75,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.604699999999866,
+          "retrieval": 2.96,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.504899999999907,
+          "retrieval": 5.41,
+          "cache": "HIT"
+        },
+        {
+          "ms": 16.622200000001612,
+          "retrieval": 6.23,
+          "cache": "HIT"
+        },
+        {
+          "ms": 19.124100000000908,
+          "retrieval": 10.14,
+          "cache": "HIT"
+        },
+        {
+          "ms": 19.718399999999747,
+          "retrieval": 7.99,
+          "cache": "HIT"
+        },
+        {
+          "ms": 21.573599999999715,
+          "retrieval": 7.63,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.014600000000428,
+          "retrieval": 3.79,
+          "cache": "HIT"
+        },
+        {
+          "ms": 24.75420000000122,
+          "retrieval": 5.85,
+          "cache": "HIT"
+        },
+        {
+          "ms": 23.40689999999995,
+          "retrieval": 9.75,
+          "cache": "HIT"
+        },
+        {
+          "ms": 32.6218000000008,
+          "retrieval": 14.63,
+          "cache": "HIT"
+        },
+        {
+          "ms": 25.098799999999756,
+          "retrieval": 12.84,
+          "cache": "HIT"
+        },
+        {
+          "ms": 21.39390000000094,
+          "retrieval": 3.99,
+          "cache": "HIT"
+        },
+        {
+          "ms": 54.78390000000036,
+          "retrieval": 38.63,
+          "cache": "HIT"
+        },
+        {
+          "ms": 23.96140000000014,
+          "retrieval": 4.84,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.854199999999764,
+          "retrieval": 3.86,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.565599999999904,
+          "retrieval": 3.14,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.704999999999927,
+          "retrieval": 3.37,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.707400000001144,
+          "retrieval": 3.28,
+          "cache": "HIT"
+        },
+        {
+          "ms": 15.326499999999214,
+          "retrieval": 3.37,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.401699999998527,
+          "retrieval": 2.97,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.15310000000136,
+          "retrieval": 3.59,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.825600000000122,
+          "retrieval": 3.79,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.078300000001036,
+          "retrieval": 3.37,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.438100000001214,
+          "retrieval": 3.59,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.286400000000867,
+          "retrieval": 2.95,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.053900000000795,
+          "retrieval": 2.6,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.415600000000268,
+          "retrieval": 2.46,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.16820000000007,
+          "retrieval": 2.47,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.868199999998978,
+          "retrieval": 3.06,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.811100000000806,
+          "retrieval": 2.83,
+          "cache": "HIT"
+        },
+        {
+          "ms": 34.33889999999883,
+          "retrieval": 8.36,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.70560000000114,
+          "retrieval": 4.07,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.861800000000585,
+          "retrieval": 3.43,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.02560000000085,
+          "retrieval": 3.03,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.958300000000236,
+          "retrieval": 2.81,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.208299999998417,
+          "retrieval": 5.06,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.0653999999995,
+          "retrieval": 4.39,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.354800000000978,
+          "retrieval": 3.99,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.52809999999954,
+          "retrieval": 3.47,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.209899999999834,
+          "retrieval": 3.29,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.130300000000716,
+          "retrieval": 4.01,
+          "cache": "HIT"
+        },
+        {
+          "ms": 32.53639999999905,
+          "retrieval": 7.09,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.220099999998638,
+          "retrieval": 5.87,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.126099999999497,
+          "retrieval": 6.69,
+          "cache": "HIT"
+        },
+        {
+          "ms": 18.33480000000054,
+          "retrieval": 7.99,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.753700000001118,
+          "retrieval": 3.19,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.024199999999837,
+          "retrieval": 3.25,
+          "cache": "HIT"
+        },
+        {
+          "ms": 14.034499999999753,
+          "retrieval": 3.83,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.09900000000016,
+          "retrieval": 6.63,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.729000000001179,
+          "retrieval": 4.12,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.721700000000055,
+          "retrieval": 3.7,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.89470000000074,
+          "retrieval": 3.47,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.968899999999849,
+          "retrieval": 3.27,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.168600000000879,
+          "retrieval": 3.12,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.868800000000192,
+          "retrieval": 3.05,
+          "cache": "HIT"
+        },
+        {
+          "ms": 8.932399999999689,
+          "retrieval": 2.6,
+          "cache": "HIT"
+        },
+        {
+          "ms": 15.669499999999971,
+          "retrieval": 2.47,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.092100000001665,
+          "retrieval": 3,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.118500000000495,
+          "retrieval": 2.93,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.645000000000437,
+          "retrieval": 3.91,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.725500000000466,
+          "retrieval": 3.54,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.23530000000028,
+          "retrieval": 3.44,
+          "cache": "HIT"
+        },
+        {
+          "ms": 18.19470000000001,
+          "retrieval": 5.21,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.955700000000434,
+          "retrieval": 4.88,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.141499999999724,
+          "retrieval": 4.87,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.905899999999747,
+          "retrieval": 6.04,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.582099999999627,
+          "retrieval": 4.1,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.349299999999857,
+          "retrieval": 3.2,
+          "cache": "HIT"
+        },
+        {
+          "ms": 15.321799999999712,
+          "retrieval": 3.39,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.940100000001621,
+          "retrieval": 3.6,
+          "cache": "HIT"
+        },
+        {
+          "ms": 13.594199999999546,
+          "retrieval": 2.22,
+          "cache": "HIT"
+        },
+        {
+          "ms": 23.188899999999194,
+          "retrieval": 3.14,
+          "cache": "HIT"
+        },
+        {
+          "ms": 19.785000000001673,
+          "retrieval": 2.45,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.57550000000083,
+          "retrieval": 2.59,
+          "cache": "HIT"
+        },
+        {
+          "ms": 10.650900000000547,
+          "retrieval": 3.34,
+          "cache": "HIT"
+        },
+        {
+          "ms": 12.89429999999993,
+          "retrieval": 2.79,
+          "cache": "HIT"
+        },
+        {
+          "ms": 23.526899999998932,
+          "retrieval": 3.91,
+          "cache": "HIT"
+        },
+        {
+          "ms": 20.293799999999464,
+          "retrieval": 3.5,
+          "cache": "HIT"
+        },
+        {
+          "ms": 20.976000000000568,
+          "retrieval": 3.27,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.373899999998685,
+          "retrieval": 2.67,
+          "cache": "HIT"
+        },
+        {
+          "ms": 11.678499999999985,
+          "retrieval": 4.16,
+          "cache": "HIT"
+        },
+        {
+          "ms": 9.735799999998562,
+          "retrieval": 2.66,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.377000000000407,
+          "retrieval": 3.21,
+          "cache": "HIT"
+        },
+        {
+          "ms": 22.60820000000058,
+          "retrieval": 2.73,
+          "cache": "HIT"
+        },
+        {
+          "ms": 21.678099999999176,
+          "retrieval": 2.73,
+          "cache": "HIT"
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "bypass": true,
+      "requests": 120,
+      "requestsPerSecond": 151.86543912144845,
+      "httpMs": {
+        "p50": 23.676899999998568,
+        "p95": 38.08640000000014,
+        "p99": 50.88750000000073
+      },
+      "retrievalMs": {
+        "p50": 14.24,
+        "p95": 26.66,
+        "p99": 30.97
+      },
+      "samples": [
+        {
+          "ms": 28.481900000000678,
+          "retrieval": 14.16,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 34.12750000000051,
+          "retrieval": 18.74,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 50.88750000000073,
+          "retrieval": 25.47,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 51.43320000000131,
+          "retrieval": 23.48,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 31.269099999999526,
+          "retrieval": 16.78,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 37.44659999999931,
+          "retrieval": 16.92,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 25.45390000000043,
+          "retrieval": 12.14,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 32.059400000000096,
+          "retrieval": 17.81,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 27.16070000000036,
+          "retrieval": 18.27,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.014099999998507,
+          "retrieval": 11.79,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.29370000000017,
+          "retrieval": 15.5,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.889000000001033,
+          "retrieval": 15.13,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 28.63090000000011,
+          "retrieval": 21.67,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 25.72900000000118,
+          "retrieval": 16.82,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.147399999999834,
+          "retrieval": 12.7,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.201600000000326,
+          "retrieval": 12.7,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.558399999999892,
+          "retrieval": 12.66,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.27310000000034,
+          "retrieval": 13.64,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.563900000001013,
+          "retrieval": 15.14,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 33.8760999999995,
+          "retrieval": 27.54,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 33.0507000000016,
+          "retrieval": 26.88,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 36.0650999999998,
+          "retrieval": 28.72,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 34.27690000000075,
+          "retrieval": 28.97,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.786700000000565,
+          "retrieval": 16.32,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.88130000000092,
+          "retrieval": 13.44,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.63550000000032,
+          "retrieval": 11.11,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.478299999998853,
+          "retrieval": 13.54,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.72240000000056,
+          "retrieval": 10.72,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.32339999999931,
+          "retrieval": 12.97,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.254800000000614,
+          "retrieval": 11.09,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.546800000000076,
+          "retrieval": 12.44,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 37.230900000000474,
+          "retrieval": 16.85,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.015199999999822,
+          "retrieval": 18.47,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 24.38919999999962,
+          "retrieval": 16.98,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.95969999999943,
+          "retrieval": 14.5,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 34.20519999999851,
+          "retrieval": 25.48,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 34.918900000000576,
+          "retrieval": 26.66,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 29.227499999999054,
+          "retrieval": 24.09,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 38.834500000000844,
+          "retrieval": 30.97,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.796800000000076,
+          "retrieval": 11,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.946500000000015,
+          "retrieval": 15.77,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 24.075000000000728,
+          "retrieval": 15.05,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.054699999998775,
+          "retrieval": 16.03,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.48990000000049,
+          "retrieval": 12.42,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.457300000000032,
+          "retrieval": 12.11,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.582300000000032,
+          "retrieval": 11.54,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.282999999999447,
+          "retrieval": 16.47,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.32499999999891,
+          "retrieval": 14.24,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.39220000000023,
+          "retrieval": 13.78,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.64179999999942,
+          "retrieval": 12.43,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.374499999999898,
+          "retrieval": 11.88,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.99319999999898,
+          "retrieval": 14.86,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 36.15149999999994,
+          "retrieval": 26.04,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 36.33399999999892,
+          "retrieval": 26.08,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 31.9429999999993,
+          "retrieval": 23.18,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 34.8726000000006,
+          "retrieval": 16.44,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 24.415899999999965,
+          "retrieval": 12.62,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.10020000000077,
+          "retrieval": 13.25,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.698699999999008,
+          "retrieval": 12,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 30.46520000000055,
+          "retrieval": 16.9,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.528000000000247,
+          "retrieval": 12.32,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.662599999999657,
+          "retrieval": 10.97,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 34.781699999999546,
+          "retrieval": 14.32,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 25.625,
+          "retrieval": 17.55,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.910799999999654,
+          "retrieval": 21.64,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 27.351800000000367,
+          "retrieval": 10.31,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 25.931700000001,
+          "retrieval": 13.38,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 37.3179999999993,
+          "retrieval": 19.89,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 45.20730000000003,
+          "retrieval": 18.57,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.948300000000017,
+          "retrieval": 8.4,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 29.100399999999354,
+          "retrieval": 10.56,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.1859000000004,
+          "retrieval": 11.37,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.525399999998626,
+          "retrieval": 13.15,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.676899999998568,
+          "retrieval": 16.2,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.861800000000585,
+          "retrieval": 10.74,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.09990000000107,
+          "retrieval": 12.97,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.626900000001115,
+          "retrieval": 13.81,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.897500000000946,
+          "retrieval": 15.76,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.264400000000023,
+          "retrieval": 12.26,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.655499999998938,
+          "retrieval": 11.66,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.718800000000556,
+          "retrieval": 11.03,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.443300000000818,
+          "retrieval": 10.84,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 25.011099999999715,
+          "retrieval": 16.46,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.114400000000387,
+          "retrieval": 12.49,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.864300000001094,
+          "retrieval": 12.41,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.29069999999956,
+          "retrieval": 12.77,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.00540000000001,
+          "retrieval": 13.66,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 24.70219999999972,
+          "retrieval": 18.52,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.72860000000037,
+          "retrieval": 14.86,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.315300000000207,
+          "retrieval": 12.69,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.631400000000212,
+          "retrieval": 11.63,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 30.737600000000384,
+          "retrieval": 13.22,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 39.68329999999878,
+          "retrieval": 21.09,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 29.11110000000008,
+          "retrieval": 17.86,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 38.08640000000014,
+          "retrieval": 19.34,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 32.120199999999386,
+          "retrieval": 10.68,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 23.148300000000745,
+          "retrieval": 14.12,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 30.293499999999767,
+          "retrieval": 20.17,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 33.00380000000041,
+          "retrieval": 25.53,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 31.611700000001292,
+          "retrieval": 21.45,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 26.334199999999328,
+          "retrieval": 15.58,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 35.905399999999645,
+          "retrieval": 24.18,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 42.79749999999876,
+          "retrieval": 32.34,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 27.019599999999627,
+          "retrieval": 14.13,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.383299999999508,
+          "retrieval": 12.5,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 31.10909999999967,
+          "retrieval": 14.84,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 30.83430000000044,
+          "retrieval": 17.22,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.06420000000071,
+          "retrieval": 12.08,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 34.50930000000153,
+          "retrieval": 12.29,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.977600000000166,
+          "retrieval": 14.42,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 27.95219999999972,
+          "retrieval": 18.5,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 29.730499999999665,
+          "retrieval": 18.6,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 22.83220000000074,
+          "retrieval": 11.98,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.355099999998856,
+          "retrieval": 11.95,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 20.06919999999991,
+          "retrieval": 12.68,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 21.64509999999973,
+          "retrieval": 14.78,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 18.638100000000122,
+          "retrieval": 10.49,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 19.10360000000037,
+          "retrieval": 12.86,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 17.58770000000004,
+          "retrieval": 12.17,
+          "cache": "BYPASS"
+        },
+        {
+          "ms": 16.42749999999978,
+          "retrieval": 10.12,
+          "cache": "BYPASS"
+        }
+      ]
+    }
+  ],
+  "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "processingMs": [
+    126.5095,
+    849.913,
+    897.4746
+  ],
+  "processed": 6,
+  "cache": {
+    "hits": 240,
+    "misses": 6
+  },
+  "generation": {
+    "ms": 35962.973099999996,
+    "answer": "Notice period is 60 days.",
+    "sourceMatches": true
+  }
+}
