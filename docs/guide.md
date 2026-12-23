@@ -135,7 +135,7 @@ The worker dispatches outbox events using stable BullMQ IDs. It checks the objec
 
 The library polls active jobs. Completed means text extraction and vector indexing finished. The Python service limits PDFs to 300 pages and OCR to English. It falls back to Tesseract only on pages without text. Mixed pages, unusual layouts, handwriting and DOCX table ordering can reduce fidelity. TXT and DOCX use one logical page. These are local development defaults.
 
-Run `docker compose run --rm --no-deps -v ./tests/fixtures:/fixtures:ro ai python -m pytest -q -p no:cacheprovider` for the seven extraction checks. The generated fixtures contain only synthetic text. The Compose test also uploads an intentionally invalid PDF to exercise failure handling.
+Run `docker compose run --rm --no-deps -v ./tests/fixtures:/fixtures:ro ai python -m pytest -q -p no:cacheprovider` for the seven extraction checks. The fixtures contain only synthetic text. The Compose test also uploads an intentionally invalid PDF to exercise failure handling.
 
 ## Local retrieval
 
@@ -145,7 +145,7 @@ During image build, the models service fetches pinned quantized ONNX weights for
 
 The tokenizer splits each page into overlapping windows. CHUNK_SIZE and CHUNK_OVERLAP apply to newly indexed versions. Retrieval uses exact cosine distance over a materialized permission-scoped set plus PostgreSQL full-text ranking. RRF merges top-20 lists. Exact ranking trades speed for recall on small selections and does not use HNSW in this query. Candidate similarity threshold 0.35 is provisional. The local generator sees at most 2,600 characters and returns only a quote that can be matched back to a retrieved passage. This limits hallucinations but can reject valid paraphrases. Verbatim matching does not prove relevance. Generation can be slow on CPU. No throughput or accuracy guarantees have been established.
 
-Generated test files are synthetic. tests/compose.mjs evaluates the scanned notice against a distractor contract, checks source identity, and requests an unsupported fact. tests/retrieval.test.mjs covers changed numbers and an instruction-bearing passage. These checks do not constitute a benchmark.
+The integration test in `tests/compose.mjs` evaluates the scanned notice against a distractor contract, checks source identity, and requests an unsupported fact. tests/retrieval.test.mjs covers changed numbers and an instruction-bearing passage. These checks do not constitute a benchmark.
 
 ## AI workspace
 
@@ -165,7 +165,7 @@ Run `npm test` for API and isolation checks and `npx playwright test tests/e2e/c
 
 ![Local browser test with a synthetic two-page PDF](phase6-workspace.png)
 
-The Phase 6 Edge test generated a two-page PDF and obtained the correct 60-day quote with a page-two citation. It checked the matching text layer, reloaded the chat, reopened it from history and followed the citation at 390px width. The API isolation test uses simulated inference for repeatable follow-up and authorization checks. The browser test uses the local model.
+The Edge test verified that the answer quoted the 60-day notice period and linked to page two of the test PDF. It checked the matching text layer, reloaded the chat, reopened it from history and followed the citation at 390px width. The API isolation test uses simulated inference for repeatable follow-up and authorization checks. The browser test uses the local model.
 
 ## Local document analysis
 

@@ -1,4 +1,4 @@
-# Phase 8 local measurements
+# Local search and answer benchmarks
 
 Recorded on 22 December 2026 at 14:32 UTC. [Raw samples](local.json) · [Runner](../../tests/performance/benchmark.mjs)
 

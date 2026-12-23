@@ -2,7 +2,7 @@
 
 ## A 60-second walkthrough
 
-“I built a local document workspace for checking claims against private files. A user can compare two agreements, ask about the notice period and follow a citation to the exact version and page. The API commits version metadata and an ingestion event together. A background worker extracts text, runs OCR when needed and stores embeddings in PostgreSQL. At query time I combine semantic and keyword rankings, then check the generated quote against the retrieved text. The biggest trade-off is CPU latency. Search can be fast while a local answer can take tens of seconds or longer.”
+DocIntel links answers to specific pages and document versions. The API saves version metadata and an ingestion event in one transaction. A worker extracts text, runs OCR when needed and stores embeddings in PostgreSQL. For each question, the API combines semantic and keyword rankings and checks the proposed quote against the source. On CPU, retrieval can take milliseconds while generating an answer can take tens of seconds.
 
 Demonstrate this with the [three examples](examples). Compare January to April, select only April for chat, and inspect the citation. Ask an unrelated question to show abstention. Explain that the January and April examples are separate files. Use **Upload new version** on a document to demonstrate revision history.
 

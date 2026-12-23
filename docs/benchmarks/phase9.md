@@ -1,4 +1,4 @@
-# Phase 9 verification
+# Load testing and failure recovery
 
 [Captured measurements](phase9.json) · [k6 workload](../../tests/performance/load.js) · [Recovery checks](../../tests/recovery.mjs)
 
@@ -26,7 +26,7 @@ Latency in milliseconds uses k6 HTTP duration. Throughput divides request count 
 | 8 | Warm search | 21.27 | 38.07 | 59.97 |
 | 8 | Bypass | 33.61 | 62.54 | 92.88 |
 
-All 2,600 deliberately warmed lookups hit Redis. Another 2,600 bypassed it and used local embeddings and PostgreSQL. This controlled hit rate says little about organic traffic. The runs measure short bursts on a tiny corpus. They exclude concurrent generation, uploads, TLS, browser rendering and sustained resource pressure. Use the [Phase 8 evaluation](README.md) for multi-file retrieval and separate generation measurements.
+All 2,600 deliberately warmed lookups hit Redis. Another 2,600 bypassed it and used local embeddings and PostgreSQL. This controlled hit rate says little about organic traffic. The runs measure short bursts on a tiny corpus. They exclude concurrent generation, uploads, TLS, browser rendering and sustained resource pressure. Use the [six-document evaluation](README.md) for multi-file retrieval and separate generation measurements.
 
 ## Service interruptions
 
